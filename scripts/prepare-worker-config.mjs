@@ -56,7 +56,7 @@ if (!built.main || !fs.existsSync(path.resolve(directory, built.main)) || !built
 
 const config = {
   name: "ripees-" + target,
-  account_id: value("ACCOUNT_ID") || "892563ff5d2083db84ab22524490dcdf",
+  account_id: value("ACCOUNT_ID") || "7ab8d26bb025d3d6a9d5fae3398fc094",
   main: built.main,
   compatibility_date: built.compatibility_date,
   compatibility_flags: built.compatibility_flags,

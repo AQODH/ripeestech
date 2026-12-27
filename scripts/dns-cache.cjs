@@ -1,8 +1,8 @@
 const dns = require("node:dns");
 
 const hosts = {
-  "api.cloudflare.com": "104.19.192.176",
-  "dash.cloudflare.com": "104.17.110.184"
+  "api.cloudflare.com": "104.19.192.174",
+  "dash.cloudflare.com": "104.17.111.184"
 };
 
 const originalLookup = dns.lookup.bind(dns);
